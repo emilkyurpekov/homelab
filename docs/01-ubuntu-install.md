@@ -5,10 +5,7 @@
 - Tool: Balena Etcher (on main PC, Windows)
 
 ## 2. Booting from USB
-(попълваш после)
 
 ## 3. Installation
-(попълваш после)
 
 ## 4. First boot
-(попълваш после)
