@@ -1,2 +1,3 @@
 # homelab
-Self-hosted homelab built on a 4 GB RAM PC: Linux, Docker Compose, networking and monitoring.
+Self-hosted homelab built on a 8 GB RAM Lenovo Thinkpad
+: Linux, Docker Compose, networking and monitoring.
